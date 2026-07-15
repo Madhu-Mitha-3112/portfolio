@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Madhu Mitha N — Java Full Stack Developer</title>
+<meta name="description" content="Portfolio of Madhu Mitha N — Java Full Stack Developer. Spring Boot, Hibernate, MySQL, REST APIs. IEEE-published engineer, 2026 ECE graduate.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/devicon/2.17.0/devicon.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ BACKGROUND LAYERS ============ -->
+<div class="bg-layer" aria-hidden="true">
+  <div class="bg-gradient"></div>
+  <div class="bg-grid"></div>
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+  <canvas id="particle-canvas"></canvas>
+  <div class="code-symbols" id="code-symbols"></div>
+</div>
+
+<!-- ============ PROGRESS BAR ============ -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- ============ NAVBAR ============ -->
+<header class="navbar" id="navbar">
+  <nav class="nav-inner">
+    <a href="#hero" class="nav-logo">
+      <span class="logo-bracket">&lt;</span>MM<span class="logo-bracket">/&gt;</span>
+    </a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about" class="nav-link"><span>About</span></a></li>
+      <li><a href="#skills" class="nav-link"><span>Skills</span></a></li>
+      <li><a href="#projects" class="nav-link"><span>Projects</span></a></li>
+      <li><a href="#experience" class="nav-link"><span>Experience</span></a></li>
+      <li><a href="#education" class="nav-link"><span>Education</span></a></li>
+      <li><a href="#certifications" class="nav-link"><span>Certifications</span></a></li>
+      <li><a href="#publications" class="nav-link"><span>Publications</span></a></li>
+      <li><a href="#contact" class="nav-link"><span>Contact</span></a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <a href="assets/Madhu_Mitha_N_Resume.pdf" class="btn btn-nav" download>Resume</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero">
+  <div class="hero-inner">
+
+    <div class="hero-left">
+      <p class="eyebrow reveal-up"><span class="status-dot"></span>Open to Java Full Stack &amp; GET roles</p>
+
+      <h1 class="hero-title reveal-up" style="--delay:1">
+        <span class="hero-greet">Hi, I'm</span>
+        <span class="hero-name">Madhu Mitha N</span>
+      </h1>
+
+      <h2 class="hero-role reveal-up" style="--delay:2">
+        <span id="typedRole"></span><span class="caret">|</span>
+      </h2>
+
+      <p class="hero-desc reveal-up" style="--delay:3">
+        ECE 2026 graduate transitioning into Java full-stack development — hands-on with a
+        production-grade <strong>Spring Boot REST API</strong> secured by JWT and RBAC, a deployed
+        AI chatbot, and an IEEE-published research paper. Seeking an entry-level Java Developer
+        role to apply solid engineering principles in a structured, product-driven team.
+      </p>
+
+      <div class="hero-actions reveal-up" style="--delay:4">
+        <a href="assets/Madhu_Mitha_N_Resume.pdf" class="btn btn-primary" download>
+          <span>Download Resume</span>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-secondary">
+          <span>Contact Me</span>
+        </a>
+      </div>
+
+      <div class="hero-socials reveal-up" style="--delay:5">
+        <a href="https://www.linkedin.com/in/madhumitha31" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn" data-tip="LinkedIn">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M19 0h-14c-2.76 0-5 2.24-5 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24 5-5v-14c0-2.76-2.24-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.27c-.97 0-1.75-.78-1.75-1.75s.78-1.75 1.75-1.75 1.75.78 1.75 1.75-.78 1.75-1.75 1.75zm13.5 12.27h-3v-5.6c0-1.34-.03-3.07-1.87-3.07-1.87 0-2.16 1.46-2.16 2.97v5.7h-3v-11h2.88v1.5h.04c.4-.76 1.38-1.56 2.84-1.56 3.04 0 3.6 2 3.6 4.59v6.47z"/></svg>
+        </a>
+        <a href="https://github.com/Madhu-Mitha-3112" target="_blank" rel="noopener" class="social-icon" aria-label="GitHub" data-tip="GitHub">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 0c-6.63 0-12 5.37-12 12 0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.29-.01-1.04-.02-2.04-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.3 3.5.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23.96-.27 1.98-.4 3-.4s2.04.13 3 .4c2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.61-.01 2.9-.01 3.29 0 .32.22.7.83.58 4.76-1.59 8.2-6.08 8.2-11.38 0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="mailto:madhumithanatarajan3112@gmail.com" class="social-icon" aria-label="Email" data-tip="Email">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z" opacity="0"/><path d="M3 6l9 6 9-6M3 6v12h18V6a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1z"/></svg>
+        </a>
+        <a href="tel:+918667756645" class="social-icon" aria-label="Phone" data-tip="Phone">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-right reveal-in" style="--delay:2">
+      <div class="avatar-stage">
+        <div class="orbit-ring ring-1"></div>
+        <div class="orbit-ring ring-2"></div>
+
+        <div class="floating-badge fb-1" style="--fx:-160px; --fy:-120px;"><i class="devicon-java-plain colored"></i></div>
+        <div class="floating-badge fb-2" style="--fx:170px; --fy:-90px;"><i class="devicon-spring-plain colored"></i></div>
+        <div class="floating-badge fb-3" style="--fx:-190px; --fy:40px;"><i class="devicon-git-plain colored"></i></div>
+        <div class="floating-badge fb-4" style="--fx:190px; --fy:60px;"><i class="devicon-mysql-plain colored"></i></div>
+        <div class="floating-badge fb-5" style="--fx:-140px; --fy:170px;"><i class="devicon-docker-plain colored"></i></div>
+        <div class="floating-badge fb-6" style="--fx:150px; --fy:190px;"><i class="devicon-html5-plain colored"></i></div>
+        <div class="floating-badge fb-7" style="--fx:0px; --fy:-190px;"><i class="devicon-javascript-plain colored"></i></div>
+        <div class="floating-badge fb-8" style="--fx:0px; --fy:210px;"><i class="devicon-css3-plain colored"></i></div>
+
+        <div class="avatar-glow"></div>
+        <div class="avatar-circle">
+  <img src="assets/profile.jpeg" alt="Madhu Mitha N" class="avatar-photo">
+</div>
+      </div>
+    </div>
+
+  </div>
+
+  <a href="#about" class="scroll-cue" aria-label="Scroll down">
+    <span></span>
+  </a>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="section" id="about">
+  <div class="section-inner">
+    <p class="section-eyebrow reveal-up">// about-me</p>
+    <h2 class="section-title reveal-up">About Me</h2>
+
+    <div class="about-grid">
+      <div class="about-text reveal-up">
+        <p>
+          I'm an Electronics and Communication Engineering graduate (Class of 2026, CGPA 8.35)
+          who found my footing in backend software engineering. What started as coursework in
+          circuits and signal processing turned into a genuine pull toward building systems —
+          APIs that hold up under real constraints, data models that make sense, and code that's
+          easy for the next person to read.
+        </p>
+        <p>
+          My recent work centers on the Java ecosystem: <strong>Spring Boot</strong>,
+          <strong>Hibernate/JPA</strong>, and <strong>MySQL</strong>, with a strong emphasis on
+          layered architecture, authentication/authorization, and clean API design documented via
+          Swagger/OpenAPI. Alongside that, I published IEEE research on V2V communication using
+          microstrip patch antennas — a nod to where I started, in RF and embedded systems.
+        </p>
+        <p>
+          I'm now looking for an entry-level Java Full Stack Developer or Graduate Engineer
+          Trainee role where I can apply SOLID engineering principles inside a structured,
+          product-driven team.
+        </p>
+
+        <div class="about-quickfacts">
+          <div class="qf-item">
+            <span class="qf-label">Based in</span>
+            <span class="qf-value">Chennai / Bangalore</span>
+          </div>
+          <div class="qf-item">
+            <span class="qf-label">Education</span>
+            <span class="qf-value">B.E. ECE, 2026</span>
+          </div>
+          <div class="qf-item">
+            <span class="qf-label">CGPA</span>
+            <span class="qf-value">8.35 / 10</span>
+          </div>
+          <div class="qf-item">
+            <span class="qf-label">Focus</span>
+            <span class="qf-value">Java · Spring Boot</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-panel reveal-up">
+        <div class="terminal-card">
+          <div class="terminal-bar">
+            <span class="tdot td-red"></span><span class="tdot td-yellow"></span><span class="tdot td-green"></span>
+            <span class="terminal-title">about.json</span>
+          </div>
+          <pre class="terminal-body"><code><span class="tk-punc">{</span>
+  <span class="tk-key">"name"</span><span class="tk-punc">:</span> <span class="tk-str">"Madhu Mitha N"</span><span class="tk-punc">,</span>
+  <span class="tk-key">"role"</span><span class="tk-punc">:</span> <span class="tk-str">"Java Full Stack Developer"</span><span class="tk-punc">,</span>
+  <span class="tk-key">"graduate"</span><span class="tk-punc">:</span> <span class="tk-str">"ECE, 2026"</span><span class="tk-punc">,</span>
+  <span class="tk-key">"stack"</span><span class="tk-punc">:</span> <span class="tk-punc">[</span><span class="tk-str">"Java"</span><span class="tk-punc">,</span> <span class="tk-str">"Spring Boot"</span><span class="tk-punc">,</span>
+            <span class="tk-str">"Hibernate"</span><span class="tk-punc">,</span> <span class="tk-str">"MySQL"</span><span class="tk-punc">]</span><span class="tk-punc">,</span>
+  <span class="tk-key">"publication"</span><span class="tk-punc">:</span> <span class="tk-str">"IEEE Xplore, ICCCT 2025"</span><span class="tk-punc">,</span>
+  <span class="tk-key">"openTo"</span><span class="tk-punc">:</span> <span class="tk-str">"entry-level roles"</span><span class="tk-punc">,</span>
+  <span class="tk-key">"status"</span><span class="tk-punc">:</span> <span class="tk-bool">true</span>
+<span class="tk-punc">}</span></code></pre>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section class="section section-alt" id="skills">
+  <div class="section-inner">
+    <p class="section-eyebrow reveal-up">// tech-stack</p>
+    <h2 class="section-title reveal-up">Skills</h2>
+    <p class="section-sub reveal-up">Tools and technologies I use to design, build, secure, and document backend systems.</p>
+
+    <div class="skills-groups">
+
+      <div class="skill-group reveal-up">
+        <h3 class="skill-group-title">Languages &amp; Core</h3>
+        <div class="skill-cards">
+          <div class="skill-card"><i class="devicon-java-plain colored"></i><span>Java 17</span></div>
+          <div class="skill-card"><i class="devicon-mysql-plain colored"></i><span>SQL</span></div>
+          <div class="skill-card"><i class="devicon-html5-plain colored"></i><span>HTML5</span></div>
+          <div class="skill-card"><i class="devicon-css3-plain colored"></i><span>CSS3</span></div>
+          <div class="skill-card"><i class="devicon-javascript-plain colored"></i><span>JavaScript</span></div>
+        </div>
+      </div>
+
+      <div class="skill-group reveal-up">
+        <h3 class="skill-group-title">Backend &amp; Frameworks</h3>
+        <div class="skill-cards">
+          <div class="skill-card"><i class="devicon-spring-plain colored"></i><span>Spring Boot</span></div>
+          <div class="skill-card"><i class="devicon-spring-plain colored"></i><span>Spring MVC</span></div>
+          <div class="skill-card"><i class="devicon-spring-plain colored"></i><span>Spring Security</span></div>
+          <div class="skill-card"><i class="devicon-hibernate-plain colored"></i><span>Hibernate / JPA</span></div>
+          <div class="skill-card"><i class="devicon-maven-plain colored"></i><span>Maven</span></div>
+          <div class="skill-card"><span class="skill-glyph">&#128273;</span><span>JWT</span></div>
+          <div class="skill-card"><span class="skill-glyph">&#8644;</span><span>REST API</span></div>
+        </div>
+      </div>
+
+      <div class="skill-group reveal-up">
+        <h3 class="skill-group-title">Database</h3>
+        <div class="skill-cards">
+          <div class="skill-card"><i class="devicon-mysql-plain colored"></i><span>MySQL</span></div>
+        </div>
+      </div>
+
+      <div class="skill-group reveal-up">
+        <h3 class="skill-group-title">Testing &amp; Docs</h3>
+        <div class="skill-cards">
+          <div class="skill-card"><i class="devicon-junit-plain colored"></i><span>JUnit 5</span></div>
+          <div class="skill-card"><i class="devicon-postman-plain colored"></i><span>Postman</span></div>
+          <div class="skill-card"><i class="devicon-swagger-plain colored"></i><span>Swagger / OpenAPI</span></div>
+        </div>
+      </div>
+
+      <div class="skill-group reveal-up">
+        <h3 class="skill-group-title">Tools</h3>
+        <div class="skill-cards">
+          <div class="skill-card"><i class="devicon-git-plain colored"></i><span>Git</span></div>
+          <div class="skill-card"><i class="devicon-github-original colored"></i><span>GitHub</span></div>
+          <div class="skill-card"><i class="devicon-intellij-plain colored"></i><span>IntelliJ IDEA</span></div>
+          <div class="skill-card"><i class="devicon-vscode-plain colored"></i><span>VS Code</span></div>
+          <div class="skill-card"><i class="devicon-githubactions-plain colored"></i><span>GitHub Actions</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="section" id="projects">
+  <div class="section-inner">
+    <p class="section-eyebrow reveal-up">// featured-work</p>
+    <h2 class="section-title reveal-up">Featured Projects</h2>
+    <p class="section-sub reveal-up">Selected projects spanning backend APIs, AI integration, and frontend engineering.</p>
+
+    <div class="project-grid">
+
+      <article class="project-card reveal-up" data-tilt>
+        <div class="project-media">
+          <div class="project-glyph"><i class="devicon-spring-plain colored"></i></div>
+          <div class="project-media-grid"></div>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">Smart Student Management Portal</h3>
+          <p class="project-desc">
+            A production-grade Spring Boot REST API with 12+ endpoints across four modules
+            (registration, attendance, marks, admin dashboard), built on a strict
+            controller&ndash;service&ndash;repository&ndash;DTO architecture. Secured with Spring
+            Security and JWT-based 2-role RBAC, backed by a normalised 5-table MySQL schema with
+            server-side pagination and keyword search, and fully documented with Swagger/OpenAPI.
+          </p>
+          <div class="chip-row">
+            <span class="chip">Java 17</span>
+            <span class="chip">Spring Boot</span>
+            <span class="chip">Spring Security</span>
+            <span class="chip">Hibernate/JPA</span>
+            <span class="chip">MySQL</span>
+            <span class="chip">JWT</span>
+          </div>
+          <div class="project-links">
+            <span class="btn btn-ghost btn-disabled" title="Repository not public yet">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 0c-6.63 0-12 5.37-12 12 0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.29-.01-1.04-.02-2.04-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.3 3.5.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23.96-.27 1.98-.4 3-.4s2.04.13 3 .4c2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.61-.01 2.9-.01 3.29 0 .32.22.7.83.58 4.76-1.59 8.2-6.08 8.2-11.38 0-6.63-5.37-12-12-12z"/></svg>
+              Private Repository
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal-up" data-tilt>
+        <div class="project-media">
+          <div class="project-glyph"><i class="devicon-python-plain colored"></i></div>
+          <div class="project-media-grid"></div>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">Mad Chat — Full-Stack AI Chatbot</h3>
+          <p class="project-desc">
+            A responsive full-stack AI chatbot integrating the Google Gemini API, with
+            session-isolated chat contexts per user to prevent cross-session data leakage.
+            Handles secure API key management, real-time streaming responses, and
+            syntax-highlighted code blocks with one-click copy for a smoother developer
+            experience.
+          </p>
+          <div class="chip-row">
+            <span class="chip">Python</span>
+            <span class="chip">Flask</span>
+            <span class="chip">Gemini API</span>
+            <span class="chip">HTML5</span>
+            <span class="chip">CSS3</span>
+            <span class="chip">JavaScript</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Madhu-Mitha-3112/AI-Chatbot" target="_blank" rel="noopener" class="btn btn-ghost">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 0c-6.63 0-12 5.37-12 12 0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.29-.01-1.04-.02-2.04-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.3 3.5.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23.96-.27 1.98-.4 3-.4s2.04.13 3 .4c2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.61-.01 2.9-.01 3.29 0 .32.22.7.83.58 4.76-1.59 8.2-6.08 8.2-11.38 0-6.63-5.37-12-12-12z"/></svg>
+              View Code
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal-up" data-tilt>
+        <div class="project-media">
+          <div class="project-glyph"><i class="devicon-javascript-plain colored"></i></div>
+          <div class="project-media-grid"></div>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">Appointment Scheduling Web App</h3>
+          <p class="project-desc">
+            A complete multi-file appointment scheduling application built with vanilla
+            HTML5, CSS3, and JavaScript — no frameworks. Covers booking flows, schedule
+            views, and form validation, structured as a clean multi-file project rather than
+            a single monolithic page.
+          </p>
+          <div class="chip-row">
+            <span class="chip">HTML5</span>
+            <span class="chip">CSS3</span>
+            <span class="chip">Vanilla JS</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Madhu-Mitha-3112/appointment-scheduler" target="_blank" rel="noopener" class="btn btn-ghost">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 0c-6.63 0-12 5.37-12 12 0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.29-.01-1.04-.02-2.04-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.3 3.5.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23.96-.27 1.98-.4 3-.4s2.04.13 3 .4c2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.61-.01 2.9-.01 3.29 0 .32.22.7.83.58 4.76-1.59 8.2-6.08 8.2-11.38 0-6.63-5.37-12-12-12z"/></svg>
+              View Code
+            </a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section class="section section-alt" id="experience">
+  <div class="section-inner">
+    <p class="section-eyebrow reveal-up">// experience</p>
+    <h2 class="section-title reveal-up">Experience</h2>
+
+    <div class="timeline">
+
+      <div class="timeline-item reveal-up">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">June 2025 · 3 Weeks</span>
+          <h3 class="timeline-role">Networking Intern</h3>
+          <p class="timeline-org">SDS Technology</p>
+          <ul class="timeline-list">
+            <li>Configured and troubleshot multi-layer enterprise network topologies using Cisco Packet Tracer, diagnosing 5+ simulated fault scenarios through TCP/IP protocol analysis under senior engineer supervision.</li>
+            <li>Studied the OSI model, subnetting, VLAN configuration, and routing protocols in live enterprise workflows, building a foundational understanding of distributed system networking.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal-up">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">June 2024 · 3 Weeks</span>
+          <h3 class="timeline-role">Embedded Systems &amp; IoT Intern</h3>
+          <p class="timeline-org">Ecrrede Technologies</p>
+          <ul class="timeline-list">
+            <li>Prototyped 2 IoT sensor integration modules on embedded hardware platforms, applying hardware-software interfacing principles to real-time data acquisition under industry mentorship.</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ EDUCATION ============ -->
+<section class="section" id="education">
+  <div class="section-inner">
+    <p class="section-eyebrow reveal-up">// education</p>
+    <h2 class="section-title reveal-up">Education</h2>
+
+    <div class="edu-grid">
+      <div class="edu-card reveal-up">
+        <div class="edu-icon">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.5 2.5 3 6 3s6-1.5 6-3v-5"/></svg>
+        </div>
+        <span class="edu-years">2022 — 2026</span>
+        <h3 class="edu-degree">B.E. Electronics and Communication Engineering</h3>
+        <p class="edu-school">Sri SaiRam Engineering College, Chennai</p>
+        <p class="edu-score">CGPA: 8.35</p>
+      </div>
+
+      <div class="edu-card reveal-up">
+        <div class="edu-icon">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.5 2.5 3 6 3s6-1.5 6-3v-5"/></svg>
+        </div>
+        <span class="edu-years">2020 — 2022</span>
+        <h3 class="edu-degree">HSC &amp; SSLC</h3>
+        <p class="edu-school">A.K.T Academy Matric Hr. Sec. School</p>
+        <p class="edu-score">89.17% (HSC) · 87.80% (SSLC)</p>
+      </div>
+    </div>
+
+    <div class="achievements reveal-up">
+      <h3 class="achievements-title">Achievements</h3>
+      <div class="achievement-row">
+        <div class="achievement-item">
+          <span class="ach-glyph">&#127942;</span>
+          <div>
+            <p class="ach-main">3rd Prize — National Poster Presentation</p>
+            <p class="ach-sub">SRM Easwari Engineering College, 2024</p>
+          </div>
+        </div>
+        <div class="achievement-item">
+          <span class="ach-glyph">&#127891;</span>
+          <div>
+            <p class="ach-main">NPTEL Topper — Environmental Science</p>
+            <p class="ach-sub">Top performers nationally, 2023</p>
+          </div>
+        </div>
+        <div class="achievement-item">
+          <span class="ach-glyph">&#128640;</span>
+          <div>
+            <p class="ach-main">Shortlisted — Smart India Hackathon (SIH)</p>
+            <p class="ach-sub">National-level government problem-solving hackathon</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CERTIFICATIONS ============ -->
+<section class="section section-alt" id="certifications">
+  <div class="section-inner">
+    <p class="section-eyebrow reveal-up">// certifications</p>
+    <h2 class="section-title reveal-up">Certifications</h2>
+
+    <div class="cert-grid">
+      <div class="cert-card reveal-up">
+        <div class="cert-badge"><i class="devicon-java-plain colored"></i></div>
+        <h3 class="cert-name">Java Programming Training Certificate</h3>
+        <p class="cert-issuer">2025</p>
+      </div>
+      <div class="cert-card reveal-up">
+        <div class="cert-badge"><span class="skill-glyph">&#129504;</span></div>
+        <h3 class="cert-name">Machine Learning &amp; Deep Learning</h3>
+        <p class="cert-issuer">NPTEL</p>
+      </div>
+      <div class="cert-card reveal-up">
+        <div class="cert-badge"><span class="skill-glyph">&#127760;</span></div>
+        <h3 class="cert-name">Computer Networks &amp; Internet Protocol</h3>
+        <p class="cert-issuer">NPTEL</p>
+      </div>
+      <div class="cert-card reveal-up">
+        <div class="cert-badge"><i class="devicon-cisco-plain colored"></i></div>
+        <h3 class="cert-name">Networking Basics &amp; Packet Tracer</h3>
+        <p class="cert-issuer">Cisco</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PUBLICATIONS ============ -->
+<section class="section" id="publications">
+  <div class="section-inner">
+    <p class="section-eyebrow reveal-up">// publications</p>
+    <h2 class="section-title reveal-up">Publications</h2>
+
+    <div class="publication-card reveal-up">
+      <div class="pub-tag">IEEE Xplore · ICCCT 2025</div>
+      <h3 class="pub-title">V2V Communication for Accident Detection Using Microstrip Patch Antenna</h3>
+      <p class="pub-desc">
+        Peer-reviewed research on vehicle-to-vehicle communication for accident detection,
+        centered on a microstrip patch antenna design. Published at ICCCT 2025 — placing the
+        author among fewer than 2% of B.E. freshers with a peer-reviewed publication.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section section-alt" id="contact">
+  <div class="section-inner">
+    <p class="section-eyebrow reveal-up">// get-in-touch</p>
+    <h2 class="section-title reveal-up">Contact</h2>
+    <p class="section-sub reveal-up">Open to entry-level Java Full Stack and Graduate Engineer Trainee roles across Chennai and Bangalore. Reach out any time.</p>
+
+    <div class="contact-grid">
+      <a href="mailto:madhumithanatarajan3112@gmail.com" class="contact-card reveal-up">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6l9 6 9-6M3 6v12h18V6a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1z"/></svg>
+        </div>
+        <div>
+          <p class="contact-label">Email</p>
+          <p class="contact-value">madhumithanatarajan3112@gmail.com</p>
+        </div>
+      </a>
+
+      <a href="tel:+918667756645" class="contact-card reveal-up">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </div>
+        <div>
+          <p class="contact-label">Phone</p>
+          <p class="contact-value">+91 86677 56645</p>
+        </div>
+      </a>
+
+      <a href="https://www.linkedin.com/in/madhumitha31" target="_blank" rel="noopener" class="contact-card reveal-up">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M19 0h-14c-2.76 0-5 2.24-5 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24 5-5v-14c0-2.76-2.24-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.27c-.97 0-1.75-.78-1.75-1.75s.78-1.75 1.75-1.75 1.75.78 1.75 1.75-.78 1.75-1.75 1.75zm13.5 12.27h-3v-5.6c0-1.34-.03-3.07-1.87-3.07-1.87 0-2.16 1.46-2.16 2.97v5.7h-3v-11h2.88v1.5h.04c.4-.76 1.38-1.56 2.84-1.56 3.04 0 3.6 2 3.6 4.59v6.47z"/></svg>
+        </div>
+        <div>
+          <p class="contact-label">LinkedIn</p>
+          <p class="contact-value">/in/madhumitha31</p>
+        </div>
+      </a>
+
+      <a href="https://github.com/Madhu-Mitha-3112" target="_blank" rel="noopener" class="contact-card reveal-up">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 0c-6.63 0-12 5.37-12 12 0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.29-.01-1.04-.02-2.04-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.3 3.5.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23.96-.27 1.98-.4 3-.4s2.04.13 3 .4c2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.61-.01 2.9-.01 3.29 0 .32.22.7.83.58 4.76-1.59 8.2-6.08 8.2-11.38 0-6.63-5.37-12-12-12z"/></svg>
+        </div>
+        <div>
+          <p class="contact-label">GitHub</p>
+          <p class="contact-value">Madhu-Mitha-3112</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p>&copy; 2026 Madhu Mitha N.</p>
+    <p>Designed &amp; Developed by Madhu Mitha N.</p>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
